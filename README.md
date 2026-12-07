@@ -46,7 +46,7 @@ Seeking opportunities in VAPT, Cybersecurity, Digital Forensics, and Security An
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn:  [Connect with me](https://www.linkedin.com/in/prachurjya-tripathy-515498254)
-- 🐙 GitHub:[ My GitHub Profile](https://github.com/tripathyrachurjya)
+- 🐙 GitHub:- 🔗 **GitHub:** [View My GitHub Profile](https://github.com/tripathypracurjya)
 
 ---
 ⭐ *Learning, exploring, and growing in cybersecurity.*
